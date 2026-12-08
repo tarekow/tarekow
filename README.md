@@ -19,23 +19,23 @@ We can be in touch here :
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Tools & Tech 
+Tools & Tech :
 
-• Linux, Kali Linux, Windows
+• Linux, Kali Linux, Windows, windows server
 
 • Packet Tracer
 
 • VSCode
 
-• Word / Excel
+• Word
 
-• Vmbox
+• VirtualBox
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Fun facts about ME
 
-• I enjoy making beats, u can say that i'm a beatmaker :D
+• I enjoy making beats :D
 
 • I play Video Games a lot
 
